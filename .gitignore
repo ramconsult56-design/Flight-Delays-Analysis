@@ -1,0 +1,16 @@
+﻿# Ignore large data files and models
+data/
+*.parquet*
+*.csv
+*.model
+
+# Python Environment and Notebook Checkpoints
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# MacOS/Windows System Files
+.DS_Store
+Thumbs.db

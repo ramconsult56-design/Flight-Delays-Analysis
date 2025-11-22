@@ -1,0 +1,17 @@
+﻿# Libraries required to run the Jupyter Notebooks:
+# 01_data_ingestion_and_cleaning.ipynb
+# EDA_Analysis.ipynb
+# Machine_learning.ipynb
+
+# Core Data Manipulation and Analysis
+pandas
+numpy
+matplotlib
+seaborn
+
+# Efficient Data I/O (Required for reading the Parquet file)
+pyarrow 
+
+# Machine Learning
+scikit-learn
+xgboost
